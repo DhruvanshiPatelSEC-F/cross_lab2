@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView } from 'react-native';
+import {View, Text, StyleSheet, ScrollView} from 'react-native';
 import AppConfig from '../../services/config';
 import Header from '../../components/common/Header';
 
@@ -30,8 +30,8 @@ const HomeScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#f5f5f5' },
-  content: { flex: 1, padding: 20 },
+  container: {flex: 1, backgroundColor: '#f5f5f5'},
+  content: {flex: 1, padding: 20},
   welcomeText: {
     fontSize: 24,
     fontWeight: 'bold',
